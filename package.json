@@ -1,0 +1,16 @@
+{
+  "name": "holoos",
+  "version": "0.1.0",
+  "private": true,
+  "description": "HoloOS — operating system for volumetric holographic displays",
+  "packageManager": "pnpm@10.33.0",
+  "scripts": {
+    "build": "pnpm -r --filter \"./packages/*\" run build",
+    "dev": "pnpm --filter holo-studio run dev",
+    "test": "pnpm --filter holoos-core run test",
+    "typecheck": "pnpm -r run typecheck"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  }
+}

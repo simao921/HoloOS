@@ -1,0 +1,11 @@
+node_modules/
+dist/
+build/
+.turbo/
+.cache/
+*.log
+.DS_Store
+.vite/
+coverage/
+.env
+.env.local
